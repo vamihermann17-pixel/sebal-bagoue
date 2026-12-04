@@ -55,9 +55,14 @@ Corrélation spatiale par date : médiane 0,53 (p10 0,21 ; p90 0,73). Corrélati
 regroupés par mois : 0,50–0,61 de novembre à février, 0,10–0,25 d'août à octobre. Biais moyen des pixels par mois : −0,45 à +0,14 mm/j d'octobre à février,
 +1,25 (mars), +1,78 (avril), +1,62 (mai), +1,09 (juin), environ +0,8 de juillet à septembre.
 
+Effet « jour dégagé » : Landsat ne voit que les jours sans nuages, qui reçoivent plus de
+rayonnement que la moyenne de la décade WaPOR (rapport médian 1,01 en nov.–janv., 1,05 en
+févr.–avr., 1,12 en mai–oct., d'après NASA POWER). Une fois cet effet retiré, le biais médian par
+date vaut −0,41 (nov.–janv.), +0,72 (févr.–avr.) et +0,49 mm/j (mai–oct.), et la corrélation des
+moyennes régionales en ET/ETo passe de 0,55 à 0,61.
+
 Lecture : bon accord en début de saison sèche, sur la géographie et sur la dynamique de
-l'ET relative. SEBAL est plus élevé que WaPOR en fin de saison sèche et en saison des pluies,
-d'autant plus que l'ET de WaPOR est basse. Deux explications restent possibles : la calibration
+l'ET relative. SEBAL reste plus élevé que WaPOR en fin de saison sèche (de mars à juin surtout). Deux explications restent possibles : la calibration
 de SEBAL date par date (le pixel froid reçoit toujours toute l'énergie disponible, même quand la
 région entière est sèche) ou une sous-estimation par WaPOR. Le NDVI du pixel froid n'explique
 pas le biais (corrélation de rang +0,12, non significative).

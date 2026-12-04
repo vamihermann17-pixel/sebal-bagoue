@@ -55,7 +55,8 @@ Voir [VALIDATION.md](VALIDATION.md).
 
 ## Limites
 Images rares en juillet-août (11 dates en 13 ans) : bilan annuel fragile. En fin de saison sèche
-et en saison des pluies, l'ET SEBAL dépasse celle de WaPOR d'environ 1 mm/j (voir VALIDATION.md).
+l'ET SEBAL dépasse celle de WaPOR d'environ 0,7 mm/j, même après correction de l'effet « jour
+dégagé » (voir VALIDATION.md).
 Météo d'un seul point NASA POWER. Pas de mesure de flux au sol : la comparaison avec WaPOR v3 est une inter-comparaison
 de modèles. NASA POWER publie le rayonnement avec plusieurs semaines de retard : les dates
 récentes sont traitées aux passages suivants.
