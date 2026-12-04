@@ -1,0 +1,6 @@
+__pycache__/
+scripts/log*.txt
+scripts/cache_sebal_60m/
+article/
+scripts/cache_sebal/scenes_avant_nettoyage.json
+scripts/cache_sebal/*.tmp.npz
